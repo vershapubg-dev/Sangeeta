@@ -169,9 +169,9 @@ html_content = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sangeeta Waghela – Certified Wellness Coach | Kolhapur & Online</title>
-<meta name="description" content="Personalized 1-on-1 wellness & nutrition coaching by Sangeeta Waghela in Kolhapur & Online. Sustainable weight loss, women's wellness, PCOS, home food meal plans, and lifelong healthy habits.">
-<meta name="keywords" content="Wellness Coach Kolhapur, Sangeeta Waghela, Weight Loss Coach, Nutrition Plan, PCOS Diet, Swasth Parivar Community, Online Diet Coaching">
+<title>SANGITA WAGHELA – Sr. Expert Weight Loss Coach &amp; Lifestyle Coach | Zoom &amp; Gandhinagar, Kolhapur</title>
+<meta name="description" content="Personalized 1-on-1 weight loss &amp; lifestyle coaching by SANGITA WAGHELA (14 years of trust). Online service globally on Zoom &amp; offline at Health Centre, Gandhinagar, Kolhapur, Maharashtra.">
+<meta name="keywords" content="Sr. Expert Weight Loss Coach, Lifestyle Coach, Sangita Waghela, Gandhinagar Kolhapur, Online Zoom Weight Loss, Swasth Parivar Community">
 
 <!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -467,23 +467,26 @@ nav {{
 .brand-name {{
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: 1.28rem;
+  font-size: 1.22rem;
   color: var(--text-main);
   line-height: 1.15;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
 }}
 
 .brand-tag {{
-  font-size: 0.78rem;
-  font-weight: 600;
+  font-size: 0.68rem;
+  font-weight: 700;
   color: var(--brand-primary);
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
+  line-height: 1.25;
 }}
 
 .nav-links {{
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 20px;
 }}
 
 .nav-links a {{
@@ -2137,8 +2140,8 @@ footer {{
 
 <!-- Top Announcement Banner -->
 <div class="top-bar">
-  <span class="pill-badge">🌿 12+ YEARS TRUST</span>
-  <span>SWASTH PARIVAR COMMUNITY · KOLHAPUR & ONLINE SESSIONS</span>
+  <span class="pill-badge">🌿 14 YEARS OF TRUST</span>
+  <span>SWASTH PARIVAR COMMUNITY · ONLINE GLOBALLY ON ZOOM &amp; GANDHINAGAR, KOLHAPUR</span>
   <span class="pill-badge">FREE FIRST CONSULTATION</span>
 </div>
 
@@ -2151,8 +2154,8 @@ footer {{
           <img src="logo/logo-transparent.png" alt="Swasth Parivar Community Logo">
         </div>
         <div class="brand-text">
-          <span class="brand-name">Sangeeta Waghela</span>
-          <span class="brand-tag">Wellness Coach · Kolhapur</span>
+          <span class="brand-name">SANGITA WAGHELA</span>
+          <span class="brand-tag">Sr. Expert Weight Loss Coach &amp; Lifestyle Coach</span>
         </div>
       </a>
 
@@ -2196,13 +2199,13 @@ footer {{
         <div class="hero-content">
           <div class="status-pill">
             <span class="status-dot"></span>
-            <span>Now Accepting Online & Kolhapur Clients</span>
+            <span>Online Globally on Zoom &amp; Health Centre, Gandhinagar, Kolhapur</span>
           </div>
 
           <h1>Transform Your Health & Energy with <span class="gradient-text">Sustainable Habits</span></h1>
           
           <p class="hero-lead">
-            I’m <b>Sangeeta Waghela</b>. For over 12 years, I've empowered busy individuals and families in Kolhapur and worldwide to lose weight, correct hormonal balance, and unlock energetic vitality — using simple Indian home foods without starvation.
+            I’m <b>SANGITA WAGHELA</b> — Sr. Expert Weight Loss Coach &amp; Lifestyle Coach. For over 14 years, I've empowered busy individuals and families at our Health Centre in Gandhinagar, Kolhapur and globally on Zoom to lose weight, correct hormonal balance, and unlock energetic vitality — using simple Indian home foods without starvation.
           </p>
 
           <div class="hero-bullets">
@@ -2218,7 +2221,7 @@ footer {{
           </div>
 
           <div class="hero-stats">
-            <div class="stat-item"><b>12+</b><span>Years Guiding Clients</span></div>
+            <div class="stat-item"><b>14+</b><span>Years of Trust</span></div>
             <div class="stat-item"><b>500+</b><span>Lives Transformed</span></div>
             <div class="stat-item"><b>100%</b><span>Personalized Food</span></div>
             <div class="stat-item"><b>5.0 ★</b><span>Client Rating</span></div>
@@ -2237,7 +2240,7 @@ footer {{
             <!-- Floating Micro-Badges -->
             <div class="float-badge badge-top">
               <div class="badge-icon-box">🏆</div>
-              <div>12-Year Trophy Awardee</div>
+              <div>14 Years of Trust</div>
             </div>
 
             <div class="float-badge badge-mid">
@@ -2262,17 +2265,17 @@ footer {{
       <div class="marquee-item"><span class="marquee-dot"></span> 100% HOME-COOKED INDIAN MEAL PLANS</div>
       <div class="marquee-item"><span class="marquee-dot"></span> SUSTAINABLE FAT LOSS & INCH LOSS</div>
       <div class="marquee-item"><span class="marquee-dot"></span> WOMEN'S HORMONAL WELLNESS (PCOS / THYROID)</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> 12 YEARS OF COMMUNITY TRUST & HONORS</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> 14 YEARS OF TRUST &amp; COMMUNITY HONORS</div>
       <div class="marquee-item"><span class="marquee-dot"></span> DAILY WHATSAPP ACCOUNTABILITY</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> IN-PERSON KOLHAPUR & ONLINE WORLDWIDE</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> ONLINE GLOBALLY ON ZOOM &amp; HEALTH CENTRE GANDHINAGAR, KOLHAPUR</div>
       <!-- duplicate for seamless loop -->
       <div class="marquee-item"><span class="marquee-dot"></span> SWASTH PARIVAR COMMUNITY</div>
       <div class="marquee-item"><span class="marquee-dot"></span> 100% HOME-COOKED INDIAN MEAL PLANS</div>
       <div class="marquee-item"><span class="marquee-dot"></span> SUSTAINABLE FAT LOSS & INCH LOSS</div>
       <div class="marquee-item"><span class="marquee-dot"></span> WOMEN'S HORMONAL WELLNESS (PCOS / THYROID)</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> 12 YEARS OF COMMUNITY TRUST & HONORS</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> 14 YEARS OF TRUST &amp; COMMUNITY HONORS</div>
       <div class="marquee-item"><span class="marquee-dot"></span> DAILY WHATSAPP ACCOUNTABILITY</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> IN-PERSON KOLHAPUR & ONLINE WORLDWIDE</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> ONLINE GLOBALLY ON ZOOM &amp; HEALTH CENTRE GANDHINAGAR, KOLHAPUR</div>
     </div>
   </div>
 
@@ -2307,13 +2310,13 @@ footer {{
           <h2>"I Walked the Talk. Before Helping Others, I Transformed Myself."</h2>
           
           <p>
-            Hi, I’m <b>Sangeeta Hiralal Waghela</b>. I didn't learn wellness from textbooks alone — I lived it. Years ago, I struggled with stubborn post-family weight gain, fatigue, and low vitality. I tried extreme restrictions, only to regain the weight.
+            Hi, I’m <b>SANGITA WAGHELA</b> — Sr. Expert Weight Loss Coach &amp; Lifestyle Coach. I didn't learn wellness from textbooks alone — I lived it. Years ago, I struggled with stubborn post-family weight gain, fatigue, and low vitality. I tried extreme restrictions, only to regain the weight.
           </p>
           <p>
             Everything changed when I adopted the principles of balanced daily nutrition, simple kitchen meals, mindful hydration, and daily accountability. I lost 16 kg, restored my glowing health, and found a lifelong passion.
           </p>
           <p>
-            Through the <b>Swasth Parivar Community</b>, my mission for the past 12 years has been simple: walk hand-in-hand with you, celebrate every small win, and build habits that fit your actual life.
+            Through the <b>Swasth Parivar Community</b>, my mission for the past 14 years has been simple: walk hand-in-hand with you, celebrate every small win, and build habits that fit your actual life.
           </p>
 
           <div class="pillars-grid">
@@ -2500,8 +2503,8 @@ footer {{
     <div class="wrap">
       <div class="section-header">
         <span class="section-tag">COACH IN ACTION</span>
-        <h2>12 Years of Community, Awards & Seminars</h2>
-        <p>Explore 38 highlights of Coach Sangeeta guiding health camps, mega seminars with hundreds of attendees, and receiving honors.</p>
+        <h2>14 Years of Community, Awards &amp; Seminars</h2>
+        <p>Explore 38 highlights of Coach Sangita guiding health camps, mega seminars with hundreds of attendees, and receiving honors.</p>
       </div>
 
       <div class="gallery-controls">
@@ -2639,7 +2642,7 @@ footer {{
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            Absolutely! Over 60% of Sangeeta's clients are online from Pune, Mumbai, Bangalore, across India, and even abroad. Everything runs smoothly via WhatsApp calls, messages, and photo updates. For clients in Kolhapur, in-person consultations are also available.
+            Absolutely! We provide <b>Online service globally on Zoom</b> so you can join from Pune, Mumbai, Bangalore, anywhere in India, or worldwide. For offline guidance, you can visit us at our <b>Health Centre, Gandhinagar, Kolhapur, Maharashtra</b>.
           </div>
         </div>
 
@@ -2680,15 +2683,29 @@ footer {{
   <section id="contact" class="section-padding section-alt">
     <div class="wrap">
       <div class="section-header">
-        <span class="section-tag">DIRECT CONNECT</span>
+        <span class="section-tag">OUR SERVICE &amp; DIRECT CONNECT</span>
         <h2>Let’s Start Your Journey Today</h2>
-        <p>Reach out directly by phone, WhatsApp, or email, or drop by our Kolhapur coaching center.</p>
+        <p><b>Online Service:</b> Globally on Zoom &nbsp;·&nbsp; <b>Offline Service:</b> Visit at Health Centre, Gandhinagar, Kolhapur, Maharashtra.</p>
+      </div>
+
+      <div class="contact-grid" style="margin-bottom:24px">
+        <div class="contact-card">
+          <div class="contact-icon">🌐</div>
+          <b>Online Service (Global)</b>
+          <p>Live 1-on-1 &amp; community coaching globally on Zoom</p>
+        </div>
+
+        <a class="contact-card" href="https://maps.google.com/?q=Gandhinagar+Kolhapur+Maharashtra" target="_blank" rel="noopener">
+          <div class="contact-icon">🏥</div>
+          <b>Offline Service (Visit Centre)</b>
+          <p>Health Centre, Gandhinagar, Kolhapur, Maharashtra</p>
+        </a>
       </div>
 
       <div class="contact-grid">
         <a class="contact-card" href="tel:+917030240606">
           <div class="contact-icon">📞</div>
-          <b>Call Sangeeta Directly</b>
+          <b>Call Sangita Directly</b>
           <p>+91 7030240606</p>
         </a>
 
@@ -2724,8 +2741,8 @@ footer {{
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <h3>Sangeeta Waghela</h3>
-        <p>Certified Wellness Coach · Swasth Parivar Community. Helping you achieve lifelong healthy weight, hormonal harmony, and vibrant vitality through sustainable habits.</p>
+        <h3>SANGITA WAGHELA</h3>
+        <p>Sr. Expert Weight Loss Coach &amp; Lifestyle Coach · Swasth Parivar Community. Helping you achieve lifelong healthy weight, hormonal harmony, and vibrant vitality through sustainable habits.</p>
       </div>
 
       <div class="footer-links">
@@ -2740,18 +2757,18 @@ footer {{
       </div>
 
       <div class="footer-links">
-        <h4>Clinic Location</h4>
+        <h4>Our Service &amp; Centre</h4>
         <ul>
-          <li>Kolhapur, Maharashtra, India</li>
+          <li>Online Service: Globally on Zoom</li>
+          <li>Offline Service: Health Centre, Gandhinagar, Kolhapur, Maharashtra</li>
           <li>Phone: +91 7030240606</li>
           <li>Email: Sangitawaghela1982@gmail.com</li>
-          <li>Online Sessions: Available Worldwide</li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
-      © 2026 Sangeeta Hiralal Waghela · Swasth Parivar Community · All Rights Reserved.<br>
+      © 2026 SANGITA HIRALAL WAGHELA · Swasth Parivar Community · 14 Years of Trust · All Rights Reserved.<br>
       Disclaimer: Wellness coaching results vary from person to person. Guidance is for lifestyle improvement and is not a substitute for clinical medical treatment.
     </div>
   </div>
@@ -2787,8 +2804,8 @@ footer {{
           <img src="logo/logo-transparent.png" alt="Sangeeta Waghela">
         </div>
         <div>
-          <b style="font-size:0.98rem;display:block">Sangeeta Waghela</b>
-          <span style="font-size:0.78rem;color:var(--brand-primary);font-weight:700">Certified Wellness Coach</span>
+          <b style="font-size:0.98rem;display:block">SANGITA WAGHELA</b>
+          <span style="font-size:0.74rem;color:var(--brand-primary);font-weight:700">Sr. Expert Weight Loss Coach &amp; Lifestyle Coach</span>
         </div>
       </div>
       <button class="modal-close-btn" onclick="closeConsultationModal()" aria-label="Close modal">✕</button>
@@ -2858,10 +2875,10 @@ footer {{
 
             <div class="form-row">
               <div class="form-field">
-                <label for="userMode">Preferred Mode</label>
+                <label for="userMode">Our Service Mode</label>
                 <select id="userMode">
-                  <option value="Online (WhatsApp / Video Call)">Online (WhatsApp / Video Call)</option>
-                  <option value="In-Person (Kolhapur Center)">In-Person (Kolhapur Center)</option>
+                  <option value="Online Service (Globally on Zoom)">Online Service (Globally on Zoom)</option>
+                  <option value="Offline Service (Health Centre, Gandhinagar, Kolhapur, Maharashtra)">Offline Service (Health Centre, Gandhinagar, Kolhapur, Maharashtra)</option>
                 </select>
               </div>
 
