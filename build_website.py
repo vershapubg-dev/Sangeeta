@@ -93,9 +93,12 @@ for i, f in enumerate(rev_files):
             "category": cat
         })
 
-# 2. Collect all CEO photos
+# 2. Collect all CEO photos & videos
 ceo_files = sorted(os.listdir('ceo'))
-ceo_unique = [f for f in ceo_files if " - Copy" not in f]
+ceo_unique = [
+    f for f in ceo_files
+    if " - Copy" not in f and f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp', '.mp4'))
+]
 ceo_data = []
 
 ceo_meta = {
@@ -138,12 +141,15 @@ ceo_meta = {
 }
 
 for i, f in enumerate(ceo_unique):
+    is_video = f.lower().endswith('.mp4')
+    media_type = "video" if is_video else "image"
     if f in ceo_meta:
         m = ceo_meta[f]
         ceo_data.append({
             "id": f"ceo-{i}",
             "file": f,
             "path": f"ceo/{urllib.parse.quote(f)}",
+            "type": media_type,
             "title": m["title"],
             "tag": m["tag"],
             "desc": m["desc"],
@@ -155,8 +161,9 @@ for i, f in enumerate(ceo_unique):
             "id": f"ceo-{i}",
             "file": f,
             "path": f"ceo/{urllib.parse.quote(f)}",
-            "title": f"Coach Sangeeta Wellness Moment #{i+1}",
-            "tag": "Wellness Journey",
+            "type": media_type,
+            "title": f"Coach Sangita Wellness Video #{i+1}" if is_video else f"Coach Sangita Wellness Moment #{i+1}",
+            "tag": "Wellness Video" if is_video else "Wellness Journey",
             "desc": "Empowering our wellness community through regular sessions, check-ins, and shared milestones.",
             "category": cat
         })
@@ -2163,7 +2170,7 @@ footer {{
         <a href="#about">About Story</a>
         <a href="#programs">Programs</a>
         <a href="#reviews">Transformations (21+)</a>
-        <a href="#coach-gallery">Coach Life (38)</a>
+        <a href="#coach-gallery">Coach Life ({len(ceo_data)})</a>
         <a href="#bmi-tool">BMI Tool</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
@@ -2183,7 +2190,7 @@ footer {{
   <a href="#about" onclick="closeDrawer()">About Story</a>
   <a href="#programs" onclick="closeDrawer()">Coaching Programs</a>
   <a href="#reviews" onclick="closeDrawer()">Client Transformations (21)</a>
-  <a href="#coach-gallery" onclick="closeDrawer()">Coach Life & Awards (38)</a>
+  <a href="#coach-gallery" onclick="closeDrawer()">Coach Life & Awards ({len(ceo_data)})</a>
   <a href="#bmi-tool" onclick="closeDrawer()">Quick BMI Check</a>
   <a href="#faq" onclick="closeDrawer()">Frequently Asked Questions</a>
   <a href="#contact" onclick="closeDrawer()">Get in Touch</a>
@@ -2504,11 +2511,11 @@ footer {{
       <div class="section-header">
         <span class="section-tag">COACH IN ACTION</span>
         <h2>14 Years of Community, Awards &amp; Seminars</h2>
-        <p>Explore 38 highlights of Coach Sangita guiding health camps, mega seminars with hundreds of attendees, and receiving honors.</p>
+        <p>Explore {len(ceo_data)} highlights of Coach Sangita guiding health camps, mega seminars with hundreds of attendees, and receiving honors.</p>
       </div>
 
       <div class="gallery-controls">
-        <button class="filter-btn active" data-coach-filter="all" onclick="filterCoachGallery('all', this)">All Highlights (38)</button>
+        <button class="filter-btn active" data-coach-filter="all" onclick="filterCoachGallery('all', this)">All Highlights ({len(ceo_data)})</button>
         <button class="filter-btn" data-coach-filter="awards" onclick="filterCoachGallery('awards', this)">Awards & Trophies</button>
         <button class="filter-btn" data-coach-filter="leadership" onclick="filterCoachGallery('leadership', this)">Leadership</button>
         <button class="filter-btn" data-coach-filter="workshops" onclick="filterCoachGallery('workshops', this)">Workshops & Camps</button>
@@ -2751,7 +2758,7 @@ footer {{
           <li><a href="#about">About Coach Sangeeta</a></li>
           <li><a href="#programs">Coaching Programs</a></li>
           <li><a href="#reviews">Transformations Gallery (21)</a></li>
-          <li><a href="#coach-gallery">Community Moments (38)</a></li>
+          <li><a href="#coach-gallery">Community Moments ({len(ceo_data)})</a></li>
           <li><a href="#bmi-tool">BMI & Health Tool</a></li>
         </ul>
       </div>
@@ -2924,6 +2931,7 @@ footer {{
 
     <div class="lightbox-img-wrapper">
       <img id="lightboxImg" src="" alt="Enlarged view">
+      <video id="lightboxVideo" controls playsinline style="display:none;max-height:72vh;max-width:100%;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,0.5)"></video>
     </div>
 
     <div class="lightbox-caption">
@@ -3000,7 +3008,6 @@ function renderReviews(filter = 'all') {{
         <h4>${{item.title}}</h4>
         <p>${{item.desc}}</p>
         <div class="tag-row">
-          <span>✓ Verified Client</span>
           <span style="color:var(--brand-accent)">Tap to view full resolution →</span>
         </div>
       </div>
@@ -3016,7 +3023,7 @@ function filterGallery(cat, btn) {{
   renderReviews(cat);
 }}
 
-// Render 38 CEO Photos Grid
+// Render CEO Photos & Videos Grid
 const coachGrid = document.getElementById('coachGrid');
 function renderCoachPhotos(filter = 'all') {{
   coachGrid.innerHTML = '';
@@ -3026,10 +3033,14 @@ function renderCoachPhotos(filter = 'all') {{
     const el = document.createElement('div');
     el.className = 'coach-item';
     el.onclick = () => openLightboxByIndex('ceo', index);
+    const mediaHtml = item.type === 'video'
+      ? `<video src="${{item.path}}" muted playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover"></video>
+         <div class="zoom-overlay" style="opacity:1;background:rgba(6,45,36,0.22)"><div class="zoom-icon">▶</div></div>`
+      : `<img src="${{item.path}}" alt="${{item.title}}" loading="lazy">
+         <div class="zoom-overlay"><div class="zoom-icon">🔍</div></div>`;
     el.innerHTML = `
       <div class="coach-img-box">
-        <img src="${{item.path}}" alt="${{item.title}}" loading="lazy">
-        <div class="zoom-overlay"><div class="zoom-icon">🔍</div></div>
+        ${{mediaHtml}}
       </div>
       <div class="coach-item-desc">
         <b>${{item.title}}</b>
@@ -3060,7 +3071,13 @@ function openLightboxByIndex(type, index) {{
 }}
 
 function openSingleLightbox(src, title, desc) {{
-  document.getElementById('lightboxImg').src = src;
+  const imgEl = document.getElementById('lightboxImg');
+  const vidEl = document.getElementById('lightboxVideo');
+  vidEl.pause();
+  vidEl.style.display = 'none';
+  vidEl.src = '';
+  imgEl.style.display = 'block';
+  imgEl.src = src;
   document.getElementById('lightboxTitle').textContent = title;
   document.getElementById('lightboxDesc').textContent = desc;
   document.querySelector('.lightbox-prev').style.display = 'none';
@@ -3074,7 +3091,21 @@ function updateLightboxContent() {{
   document.querySelector('.lightbox-next').style.display = 'grid';
   const item = currentLightboxSource[currentLightboxIndex];
   if (!item) return;
-  document.getElementById('lightboxImg').src = item.path;
+  const imgEl = document.getElementById('lightboxImg');
+  const vidEl = document.getElementById('lightboxVideo');
+  if (item.type === 'video') {{
+    imgEl.style.display = 'none';
+    imgEl.src = '';
+    vidEl.style.display = 'block';
+    vidEl.src = item.path;
+    vidEl.play().catch(() => {{}});
+  }} else {{
+    vidEl.pause();
+    vidEl.style.display = 'none';
+    vidEl.src = '';
+    imgEl.style.display = 'block';
+    imgEl.src = item.path;
+  }}
   document.getElementById('lightboxTitle').textContent = item.title;
   document.getElementById('lightboxDesc').textContent = item.tag + ' — ' + item.desc;
 }}
@@ -3086,6 +3117,9 @@ function navigateLightbox(dir) {{
 }}
 
 function closeLightbox() {{
+  const vidEl = document.getElementById('lightboxVideo');
+  vidEl.pause();
+  vidEl.src = '';
   document.getElementById('photoLightbox').classList.remove('active');
   document.body.style.overflow = '';
 }}
